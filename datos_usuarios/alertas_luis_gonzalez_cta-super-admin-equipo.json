@@ -1,0 +1,23 @@
+{
+  "id_cuenta": "cta-super-admin-equipo",
+  "usuario": "Luis Gonzalez",
+  "actualizado": "2026-12-30 22:54:13",
+  "activas": [
+    {
+      "id": "al-1798671253274",
+      "nivel": "verde",
+      "categoria": "Recordatorio",
+      "tipo_aviso": "alerta",
+      "titulo": "cvb",
+      "mensaje": "cvb",
+      "creado_por": "Luis Gonzalez",
+      "destino_tipo": "mi",
+      "destino_persona": "Luis Gonzalez",
+      "destino_etiqueta": "Para mí (Luis Gonzalez)",
+      "fecha_creacion": "2026-12-30 4:54 PM",
+      "programada_para": "2026-12-31 16:56",
+      "programada_12h": "2026-12-31 4:56 PM"
+    }
+  ],
+  "archivadas": []
+}
