@@ -2,7 +2,7 @@
   "cta-super-admin-equipo": {
     "activas": [
       {
-        "id": "vid-1798667410368",
+        "id": "vid-1798667835692",
         "nivel": "amarillo",
         "categoria": "Aviso",
         "tipo_aviso": "videollamada",
@@ -15,9 +15,9 @@
         "destino_tipo": "equipo",
         "destino_persona": "",
         "destino_etiqueta": "Para el equipo",
-        "fecha_creacion": "2026-12-30 3:50 PM",
-        "programada_para": "2026-12-30 15:50",
-        "programada_12h": "2026-12-30 3:50 PM"
+        "fecha_creacion": "2026-12-30 3:57 PM",
+        "programada_para": "2026-12-30 15:57",
+        "programada_12h": "2026-12-30 3:57 PM"
       }
     ],
     "archivadas": []
