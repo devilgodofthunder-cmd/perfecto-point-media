@@ -2,7 +2,7 @@
   "cta-super-admin-equipo": {
     "activas": [
       {
-        "id": "vid-1798655149628",
+        "id": "vid-1798667208703",
         "nivel": "amarillo",
         "categoria": "Aviso",
         "tipo_aviso": "videollamada",
@@ -15,45 +15,9 @@
         "destino_tipo": "equipo",
         "destino_persona": "",
         "destino_etiqueta": "Para el equipo",
-        "fecha_creacion": "2026-12-30 12:25 PM",
-        "programada_para": "2026-12-30 12:25",
-        "programada_12h": "2026-12-30 12:25 PM"
-      },
-      {
-        "id": "vid-1798655148067",
-        "nivel": "amarillo",
-        "categoria": "Aviso",
-        "tipo_aviso": "videollamada",
-        "url_videollamada": "https://devilgodofthunder-cmd.github.io/perfectpoint-videollamadas/?sala=PP-EQUIPO-INTERNO&equipo=Luis+Gonzalez&marca=point+grid&usuario=Luis+Gonzalez&correos=contacto%40pointgridmx.com%2Cbernardozonaautoestrena%40gmail.com&cam_inicial=off&mic_inicial=off&antesala=1&acceso_libre=1",
-        "texto_invitacion": "Invitación a reunión en PERFECT POINT con point grid",
-        "excluir_creador": true,
-        "titulo": "Se convoca a una videollamada • PP-EQUIPO-INTERNO",
-        "mensaje": "Luis Gonzalez convocó al equipo a una videollamada.",
-        "creado_por": "Luis Gonzalez",
-        "destino_tipo": "equipo",
-        "destino_persona": "",
-        "destino_etiqueta": "Para el equipo",
-        "fecha_creacion": "2026-12-30 12:25 PM",
-        "programada_para": "2026-12-30 12:25",
-        "programada_12h": "2026-12-30 12:25 PM"
-      },
-      {
-        "id": "vid-1798655146839",
-        "nivel": "amarillo",
-        "categoria": "Aviso",
-        "tipo_aviso": "videollamada",
-        "url_videollamada": "https://devilgodofthunder-cmd.github.io/perfectpoint-videollamadas/?sala=PP-EQUIPO-INTERNO&equipo=Luis+Gonzalez&marca=point+grid&usuario=Luis+Gonzalez&correos=contacto%40pointgridmx.com%2Cbernardozonaautoestrena%40gmail.com&cam_inicial=off&mic_inicial=off&antesala=1&acceso_libre=1",
-        "texto_invitacion": "Invitación a reunión en PERFECT POINT con point grid",
-        "excluir_creador": true,
-        "titulo": "Se convoca a una videollamada • PP-EQUIPO-INTERNO",
-        "mensaje": "Luis Gonzalez convocó al equipo a una videollamada.",
-        "creado_por": "Luis Gonzalez",
-        "destino_tipo": "equipo",
-        "destino_persona": "",
-        "destino_etiqueta": "Para el equipo",
-        "fecha_creacion": "2026-12-30 12:25 PM",
-        "programada_para": "2026-12-30 12:25",
-        "programada_12h": "2026-12-30 12:25 PM"
+        "fecha_creacion": "2026-12-30 3:46 PM",
+        "programada_para": "2026-12-30 15:46",
+        "programada_12h": "2026-12-30 3:46 PM"
       }
     ],
     "archivadas": []
