@@ -2,22 +2,19 @@
   "cta-super-admin-equipo": {
     "activas": [
       {
-        "id": "vid-1798667835692",
-        "nivel": "amarillo",
-        "categoria": "Aviso",
-        "tipo_aviso": "videollamada",
-        "url_videollamada": "https://devilgodofthunder-cmd.github.io/perfectpoint-videollamadas/?sala=PP-EQUIPO-INTERNO&equipo=Luis+Gonzalez&marca=point+grid&usuario=Luis+Gonzalez&correos=contacto%40pointgridmx.com%2Cbernardozonaautoestrena%40gmail.com&cam_inicial=off&mic_inicial=off&antesala=1&acceso_libre=1",
-        "texto_invitacion": "Invitación a reunión en PERFECT POINT con point grid",
-        "excluir_creador": true,
-        "titulo": "Se convoca a una videollamada • PP-EQUIPO-INTERNO",
-        "mensaje": "Luis Gonzalez convocó al equipo a una videollamada.",
+        "id": "al-1798671253274",
+        "nivel": "verde",
+        "categoria": "Recordatorio",
+        "tipo_aviso": "alerta",
+        "titulo": "cvb",
+        "mensaje": "cvb",
         "creado_por": "Luis Gonzalez",
-        "destino_tipo": "equipo",
-        "destino_persona": "",
-        "destino_etiqueta": "Para el equipo",
-        "fecha_creacion": "2026-12-30 3:57 PM",
-        "programada_para": "2026-12-30 15:57",
-        "programada_12h": "2026-12-30 3:57 PM"
+        "destino_tipo": "mi",
+        "destino_persona": "Luis Gonzalez",
+        "destino_etiqueta": "Para mí (Luis Gonzalez)",
+        "fecha_creacion": "2026-12-30 4:54 PM",
+        "programada_para": "2026-12-31 16:56",
+        "programada_12h": "2026-12-31 4:56 PM"
       }
     ],
     "archivadas": []
