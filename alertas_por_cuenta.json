@@ -2,6 +2,21 @@
   "cta-super-admin-equipo": {
     "activas": [
       {
+        "id": "al-1798671324561",
+        "nivel": "rojo",
+        "categoria": "Urgencia",
+        "tipo_aviso": "alerta",
+        "titulo": "dfb",
+        "mensaje": "dfbfdb",
+        "creado_por": "Luis Gonzalez",
+        "destino_tipo": "mi",
+        "destino_persona": "Luis Gonzalez",
+        "destino_etiqueta": "Para mí (Luis Gonzalez)",
+        "fecha_creacion": "2026-12-30 4:55 PM",
+        "programada_para": "2027-01-01 16:57",
+        "programada_12h": "2027-01-01 4:57 PM"
+      },
+      {
         "id": "al-1798671302309",
         "nivel": "amarillo",
         "categoria": "Aviso",
